@@ -1,65 +1,496 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ARSLANCYAN — Digital Artist, Illustrator & Animator.">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NQSY1KWTQK"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-NQSY1KWTQK');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ARSLANCYAN — Digital Artist</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="ARSLANCYAN — Digital Artist, Illustrator & Animator. Memes, NFT art, character design and animation. Creator of the CYANBLOXY channel.">
+<meta name="theme-color" content="#060807">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ARSLANCYAN — Digital Artist">
+<meta property="og:description" content="Characters, illustrations, memes and animation, drawn by hand with a finger in ibisPaint X.">
+<meta property="og:image" content="images/web/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@arslancyan">
+<link rel="icon" href="images/logo.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NQSY1KWTQK"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-NQSY1KWTQK');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/web/hero.webp">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--ink:#111113;--muted:#59595e;--white:#fffdf7;--accent:#c9ff32;--pink:#ff72c6;--orange:#ff9b45;--blue:#63d9ff;--line:rgba(17,17,19,.13)}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;color:var(--ink);background:rgba(125,255,20,.37);line-height:1.5;overflow-x:hidden}body:before{content:"";position:fixed;inset:-20%;z-index:-3;background:radial-gradient(circle at 12% 18%,rgba(180,255,20,.78) 0,rgba(90,255,30,.46) 22%,transparent 48%),radial-gradient(circle at 88% 22%,rgba(145,255,35,.72) 0,rgba(65,240,50,.38) 25%,transparent 50%),radial-gradient(circle at 18% 88%,rgba(155,255,25,.68) 0,rgba(65,220,55,.34) 27%,transparent 54%),radial-gradient(circle at 82% 84%,rgba(115,255,40,.72) 0,rgba(50,205,55,.34) 30%,transparent 58%),linear-gradient(135deg,rgba(125,255,20,.55),rgba(185,255,35,.44) 52%,rgba(75,235,55,.48));filter:blur(18px);transform:scale(1.08)}body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.37;background-image:url("images/art-2.jpg");background-size:cover;background-position:center;background-attachment:fixed;filter:saturate(1.3) brightness(1.12);mix-blend-mode:soft-light}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}header{position:sticky;top:0;z-index:20;background:rgba(255,253,247,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}nav{min-height:92px;height:auto;padding:12px 0;display:flex;align-items:center;justify-content:space-between}.logo{font-family:"Space Grotesk";font-weight:700;font-size:18px;display:flex!important;align-items:center!important;gap:9px;width:max-content!important;white-space:nowrap!important}.logo:before{content:"";display:block;width:32px;height:32px;flex:none;border-radius:8px;background:url("images/more-1.jpg") center/cover no-repeat;border:1px solid rgba(17,17,19,.15)}.logo-text{display:block!important;font-size:22px!important;line-height:1!important;white-space:nowrap!important;letter-spacing:.08em!important;font-weight:800!important}.navlinks{display:flex;gap:28px;color:#555;font-size:14px;font-weight:600}.navlinks a:hover{color:#111}.youtube-channels{padding:24px 0 0;border-top:0}.youtube-channel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:stretch;gap:14px}.youtube-channel-grid .youtube-channel{width:100%;max-width:none;min-height:141px;font-size:20px}.youtube-channel-grid .youtube-channel svg{width:45px;height:45px}.youtube-channel-grid .youtube-channel:not(.social-facebook):not(.social-instagram) svg{height:33px}.youtube-channel{min-height:94px;display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border:1px solid rgba(17,17,19,.16);border-radius:16px;background:rgba(255,255,255,.58);box-shadow:0 8px 22px rgba(17,17,19,.06);font-family:"Space Grotesk";font-size:17px;font-weight:700;text-align:center;transition:transform .2s ease,background .2s ease}.youtube-channel:hover{transform:translateY(-3px);background:rgba(255,255,255,.82)}.youtube-channel svg{width:30px;height:22px;flex:none}.youtube-channel.placeholder{font-size:13px;letter-spacing:.08em;color:#777;background:rgba(255,255,255,.3);border-style:dashed;box-shadow:none}.youtube-description{margin:17px auto 0;text-align:center;max-width:720px;padding:0 12px;color:#222;font-size:14px;line-height:1.7}.youtube-divider{height:2px;background:#111;margin-top:28px;margin-bottom:0;max-width:1180px}@media(max-width:560px){.youtube-channel-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.youtube-channel-grid .youtube-channel{width:100%;max-width:none;min-height:100px;font-size:12px;flex-direction:column;gap:9px;padding:14px 6px}.youtube-channel-grid .youtube-channel svg{width:32px;height:32px}.youtube-channel-grid .youtube-channel:not(.social-facebook):not(.social-instagram) svg{height:23px}.youtube-channel{min-height:82px;flex-direction:column;gap:7px;padding:12px 6px;font-size:13px}.youtube-channel svg{width:27px;height:19px}.youtube-channel.placeholder{font-size:10px}}.hero{min-height:48vh;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;padding:70px 0}.eyebrow{color:#6a7800;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}@keyframes titleShine{from{background-position:0% 0%,0% 0%,0% 0%}to{background-position:100% 100%,100% 100%,100% 100%}}.hero h1{font-family:"Space Grotesk";font-size:clamp(54px,8vw,100px);line-height:.9;letter-spacing:-.07em;max-width:800px;position:relative;isolation:isolate}.hero h1:after{content:"WHERE IDEAS\A COME TO LIFE.";white-space:pre;position:absolute;inset:0;pointer-events:none;color:transparent;background:radial-gradient(circle at 18% 25%,rgba(255,70,180,.98) 0 1.5%,transparent 4%),radial-gradient(circle at 78% 72%,rgba(70,220,255,.98) 0 1.2%,transparent 3.5%),repeating-linear-gradient(120deg,transparent 0 38%,rgba(255,235,60,.98) 44%,rgba(255,90,170,.9) 47%,rgba(90,255,190,.95) 50%,rgba(90,150,255,.85) 53%,transparent 62%);background-size:140% 140%,160% 160%,200% 200%;background-repeat:repeat;background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 0 5px rgba(255,255,255,.35));animation:titleShine 4.59s linear infinite;z-index:1;mix-blend-mode:screen}.hero p{max-width:580px;color:#111;margin:30px 0;font-size:18px;background:rgba(255,255,255,.37);padding:14px 18px;border:1px solid rgba(17,17,19,.10);border-radius:14px;box-shadow:0 8px 24px rgba(17,17,19,.06)}.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border:1px solid #222;border-radius:999px;font-weight:700;font-size:14px;background:rgba(255,255,255,.35)}.btn.primary{background:#111;color:#fff;border-color:#111}.hero-art{aspect-ratio:1/1;border-radius:28px;border:2px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;isolation:isolate;background:linear-gradient(135deg,#ffb35e,#ff72c6 48%,#63d9ff);box-shadow:0 0 0 1px #050505,0 0 12px rgba(255,255,255,.18),0 0 22px rgba(0,0,0,.65),0 14px 32px rgba(0,0,0,.22)}.hero-art img{width:100%;height:100%;object-fit:cover}.hero-art:after{display:none!important}.hero-nft-text{position:absolute;left:18px;right:18px;bottom:18px;z-index:5;color:#fff;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;text-shadow:0 2px 8px rgba(0,0,0,.7)}.hero-nft-text strong{font-family:"Space Grotesk";font-size:15px;display:block}.hero-nft-text small{display:block;font-size:11px;color:rgba(255,255,255,.9);margin-top:2px}.hero-nft-text a{flex:none;padding:7px 10px;border-radius:999px;background:#fff;color:#111;font-size:11px;font-weight:700;text-shadow:none}.hero-nft-text a:hover{background:var(--accent)}.hero-art-note{max-width:760px;margin:-35px auto 30px;text-align:center;font-size:15px;line-height:1.6;color:#292929;padding:0 16px}section{padding:63px 0;border-top:1px solid var(--line)}#work{padding-top:30px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px;gap:30px}.section-head h2{font-family:"Space Grotesk";font-size:clamp(36px,5vw,62px);letter-spacing:-.055em;line-height:1}.section-head p{color:#111;max-width:440px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.work{aspect-ratio:1/1;background:#eee;border:1px solid var(--line);border-radius:17px;overflow:hidden;position:relative;box-shadow:0 8px 20px rgba(17,17,19,.05)}.work img,.media video{width:100%;height:100%;object-fit:cover;display:block}.work img{animation:nftMotion 4.7s ease-in-out infinite;will-change:transform,filter}@keyframes nftMotion{0%,100%{transform:scale(1);filter:brightness(1)}50%{transform:scale(1.025);filter:brightness(1.08) drop-shadow(0 0 7px rgba(255,255,255,.42))}}.placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff9b45,#ff72c6 50%,#63d9ff);font-family:"Space Grotesk";font-size:22px;font-weight:700}.info{position:absolute;inset:auto 0 0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:white;opacity:0;transition:.25s}.work:hover .info{opacity:1}.info small{color:#ddd}.nft-btn{display:inline-flex;margin-top:9px;padding:7px 11px;border-radius:999px;background:#fff;color:#111;font-size:12px;font-weight:700}.nft-btn:hover{background:var(--accent)}.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.media{aspect-ratio:16/10;border-radius:17px;overflow:hidden;border:1px solid var(--line);background:#111;position:relative}.media-label{position:absolute;left:14px;bottom:12px;z-index:2;color:#fff;font-weight:700;text-shadow:0 2px 12px #000}.gif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gif{aspect-ratio:3/5;border-radius:17px;overflow:hidden;border:1px solid var(--line);background:#ddd}.gif video{width:100%;height:100%;object-fit:cover;display:block}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.about h3{font-family:"Space Grotesk";font-size:34px;letter-spacing:-.04em}.about p{color:#111;font-size:17px;margin-bottom:18px}.about-text-box{background:rgba(255,255,255,.37);padding:18px 20px;border:1px solid rgba(17,17,19,.10);border-radius:14px;box-shadow:0 8px 24px rgba(17,17,19,.06)}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}.service{padding:26px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.42)}.service h4{font-size:18px;margin-bottom:8px}.service p{font-size:14px;color:#777;margin:0}.more-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.more-grid .thumb{aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:#ddd}.more-grid img{width:100%;height:100%;object-fit:cover}.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end}.contact h2{font-family:"Space Grotesk";font-size:clamp(42px,6vw,78px);letter-spacing:-.06em;line-height:.95}.contact p{color:#666;margin-top:20px;max-width:500px}.contact-links{display:flex;flex-direction:column}.contact-links a{border-bottom:1px solid var(--line);padding:15px 0;color:#111;font-weight:600;display:flex;align-items:center;justify-content:space-between}.contact-links a img{width:24px;height:24px;object-fit:contain}footer{padding:30px 0;color:#777;font-size:13px;display:flex;justify-content:space-between}.process-note{text-align:center;color:#111;font-size:12px;line-height:1.5;margin-top:18px}.utility-note{margin-top:24px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.5)}.utility-note strong{display:block;font-family:"Space Grotesk";font-size:19px}.utility-note span{display:block;margin-top:5px;color:#666;font-size:14px}/* Open Commission redesign — scoped to this section only */
-#commission{padding:76px 0;border-top:1px solid var(--line)}
-#commission .section-head{margin-bottom:18px}
-#commission .section-head h2{color:#211f2e}
-#commission .section-head p{color:#6f6a86}
-#commission .commission-intro{max-width:680px;color:#4d4961;margin:0 0 30px;font-size:15px}
-#commission .pricing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
-#commission .price-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:34px 29px 28px;border:1px solid rgba(139,85,255,.42);border-radius:22px;background:linear-gradient(145deg,rgba(239,229,255,.78),rgba(220,239,255,.68) 52%,rgba(255,226,244,.72));backdrop-filter:blur(14px);color:#29213e;min-height:390px;box-shadow:0 8px 0 rgba(24,39,45,.12),0 0 26px rgba(160,116,255,.12);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-#commission .price-card:hover{transform:translateY(-4px);border-color:#a477ff;box-shadow:0 12px 0 rgba(8,17,14,.25),0 0 24px rgba(143,91,255,.12)}
-#commission .price-card .package-icon{font-size:31px;line-height:1;margin-bottom:20px}
-#commission .price-card h3{font-family:"Space Grotesk";font-size:24px;line-height:1.15;letter-spacing:-.035em;margin-bottom:7px;color:#29213e}
-#commission .price-card .package-label{font-size:12px;font-weight:800;letter-spacing:.045em;text-transform:uppercase;color:#8152cf;margin-bottom:18px}
-#commission .price-card p{color:#625873;font-size:14px;line-height:1.8}
-#commission .price-card ul{list-style:none;display:grid;gap:10px;margin-top:20px}
-#commission .price-card li{font-size:12px;font-weight:600;line-height:1.5;color:#514565}
-#commission .price-card li:before{content:"✓";color:#a477ff;font-size:16px;font-weight:800;margin-right:10px}
-#commission .price-footer{border-top:1px solid rgba(111,76,170,.22);padding-top:21px;margin-top:auto}
-#commission .price-caption{font-size:11px;font-weight:800;letter-spacing:.08em;color:#776b8b;text-transform:uppercase}
-#commission .price{font-family:"Space Grotesk";font-size:30px;line-height:1.2;font-weight:700;letter-spacing:-.04em;color:#282039;margin:3px 0 22px}
-#commission .price small{font-family:"DM Sans";font-size:13px;letter-spacing:0;color:#625873}
-#commission .commission-cta{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 16px;border-radius:999px;border:1px solid rgba(133,91,210,.35);background:rgba(255,255,255,.48);color:#302343;font-size:12px;font-weight:800;text-align:center;box-shadow:0 4px 0 rgba(53,35,80,.12);transition:background .2s ease,transform .2s ease}
-#commission .commission-cta:hover{background:#9a6bff;transform:translateY(-2px)}
-#commission .price-card.popular{border:2px solid #9a6bff;min-height:420px;box-shadow:0 8px 0 rgba(8,17,14,.28),0 0 24px rgba(143,91,255,.12)}
-#commission .popular-badge{position:absolute;top:-14px;right:24px;background:#c94f32;color:#fff;border-radius:999px;padding:8px 17px;font-size:11px;font-weight:800;box-shadow:0 4px 0 rgba(0,0,0,.2)}
-#commission .price-card.popular .commission-cta{background:linear-gradient(100deg,#a16aff,#bd83ff);border-color:#a16aff;color:#fff;box-shadow:0 4px 0 rgba(87,51,150,.2)}
-#commission .price-card.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:50px;min-height:300px;padding:34px 29px}
-#commission .price-card.wide .price-footer{margin-top:0}
-@media(max-width:800px){#commission .pricing{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#commission .price-card{padding:27px 22px;min-height:390px}#commission .price-card.wide{grid-column:1/-1;gap:25px}}
-@media(max-width:560px){#commission .pricing{grid-template-columns:1fr;gap:22px}#commission .price-card,#commission .price-card.popular{min-height:0}#commission .price-card.wide{grid-column:auto;display:flex;gap:25px}#commission .section-head h2{font-size:42px}}.hero-bubbles{position:absolute;inset:0;pointer-events:none;z-index:3;border-radius:inherit}.bubble-zone{position:absolute;overflow:hidden;pointer-events:none}.bubble-zone.center{left:31%;top:17%;width:31%;height:48%;border-radius:24% 24% 16% 16%}.bubble-zone.left{left:1%;top:48%;width:22%;height:30%;border-radius:28% 28% 18% 18%}.bubble-zone.right-bottom{left:59%;top:48%;width:22%;height:27%;border-radius:28% 28% 18% 18%}.bubble-zone.right-top{left:80%;top:27%;width:19%;height:38%;border-radius:28% 28% 18% 18%}.bubble{position:absolute;bottom:-22px;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(235,255,220,.72),rgba(100,255,80,.42) 38%,rgba(35,255,45,.18) 68%,transparent 76%);border:1.5px solid rgba(210,255,190,.86);box-shadow:inset 0 0 6px rgba(225,255,205,.42),0 0 7px rgba(70,255,65,.72),0 0 15px rgba(40,255,45,.38);opacity:.9;animation:bubbleRise linear infinite}.bubble::after{content:"";position:absolute;inset:20%;border:1px solid rgba(220,255,205,.38);border-radius:50%;box-shadow:0 0 4px rgba(110,255,100,.28)}.b1{width:9px;height:9px;left:8%;animation-duration:4.5s;animation-delay:-.4s}.b2{width:6px;height:6px;left:34%;animation-duration:4.1s;animation-delay:-.8s}.b3{width:8px;height:8px;left:61%;animation-duration:4.8s;animation-delay:-1s}.b4{width:5px;height:5px;left:82%;animation-duration:4.3s;animation-delay:-.55s}.b5{width:7px;height:7px;left:19%;animation-duration:4.4s;animation-delay:-.7s}.b6{width:5px;height:5px;left:48%;animation-duration:4.0s;animation-delay:-.45s}.b7{width:8px;height:8px;left:72%;animation-duration:4.7s;animation-delay:-.9s}.b8{width:5px;height:5px;left:90%;animation-duration:4.2s;animation-delay:-.3s}.b9{width:8px;height:8px;left:12%;animation-duration:4.6s;animation-delay:-.85s}.b10{width:5px;height:5px;left:40%;animation-duration:4.1s;animation-delay:-.5s}.b11{width:9px;height:9px;left:66%;animation-duration:4.9s;animation-delay:-1.05s}.b12{width:5px;height:5px;left:84%;animation-duration:4.3s;animation-delay:-.25s}.b13{width:7px;height:7px;left:15%;animation-duration:4.5s;animation-delay:-.65s}.b14{width:5px;height:5px;left:43%;animation-duration:4.0s;animation-delay:-.4s}.b15{width:8px;height:8px;left:69%;animation-duration:4.8s;animation-delay:-.95s}.b16{width:5px;height:5px;left:88%;animation-duration:4.4s;animation-delay:-.6s}@keyframes bubbleRise{0%{bottom:-22px;transform:translateX(0) scale(.72);opacity:0}10%{opacity:.72}55%{transform:translateX(5px) scale(1);opacity:.7}78%{transform:translateX(-4px) scale(.92);opacity:.48}100%{bottom:105%;transform:translateX(3px) scale(.7);opacity:0}}.motion-loading{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:rgba(8,55,20,.88);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.55);box-shadow:inset 0 0 30px rgba(20,150,55,.22),0 0 18px rgba(20,120,45,.32)}.loader-ring{width:54px;height:54px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-right-color:#fff;border-radius:50%;animation:loadingSpin 1.2s linear infinite;box-shadow:0 0 14px rgba(255,255,255,.28)}@keyframes loadingSpin{to{transform:rotate(360deg)}}
-.hero .pepecoin-glow{}
-@media(max-width:800px){.navlinks{gap:14px}.navlinks a:nth-child(2){display:none}.hero,.about,.contact{grid-template-columns:1fr;gap:35px}.hero{padding:60px 0}.hero-art{max-width:600px}.grid,.media-grid{grid-template-columns:repeat(2,1fr)}.services,.pricing{grid-template-columns:1fr}.more-grid{grid-template-columns:repeat(4,1fr)}section{padding:48px 0}}@media(max-width:500px){.wrap{width:min(100% - 24px,1180px)}.navlinks a:nth-child(3){display:none}.grid,.media-grid{gap:8px}.work,.media,.gif{border-radius:10px}.section-head{display:block}.section-head p{margin-top:15px}.more-grid{grid-template-columns:repeat(3,1fr)}}
+:root{
+  --bg:#060807;--bg-2:#0b0f0c;--surface:rgba(255,255,255,.035);--surface-2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.09);--line-2:rgba(255,255,255,.16);
+  --text:#eef4ea;--muted:#9aa59b;--dim:#6b756c;
+  --lime:#a6ff3d;--lime-2:#6dff57;--cyan:#3ee3ff;--yt:#ff2b3d;--fb:#1877f2;--ig:#e1306c;
+  --radius:22px;--ease:cubic-bezier(.2,.7,.2,1);
+  --display:"Space Grotesk",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:var(--body);color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(900px 600px at 85% -10%,rgba(166,255,61,.13),transparent 60%),
+  radial-gradient(800px 600px at -10% 30%,rgba(62,227,255,.08),transparent 60%),
+  radial-gradient(700px 500px at 60% 110%,rgba(109,255,87,.08),transparent 60%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+::selection{background:var(--lime);color:#000}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+.eyebrow:before{content:"";width:22px;height:1px;background:currentColor}
+.grad{background:linear-gradient(100deg,var(--lime) 10%,var(--cyan) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(6,8,7,.72);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:.1em}
+.logo img{width:36px;height:36px;border-radius:10px;object-fit:cover;border:1px solid var(--line-2)}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:500;color:var(--muted)}
+.navlinks a{transition:color .2s}
+.navlinks a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line-2);background:var(--surface);color:var(--text);transition:transform .25s var(--ease),background .25s,border-color .25s,box-shadow .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3);background:var(--surface-2)}
+.btn.primary{background:var(--lime);border-color:var(--lime);color:#071003;box-shadow:0 10px 30px -10px rgba(166,255,61,.6)}
+.btn.primary:hover{background:#b9ff66;box-shadow:0 14px 40px -10px rgba(166,255,61,.75)}
+.btn.sm{padding:9px 16px;font-size:13px}
+
+/* CYANBLOXY channel */
+.channel{padding:28px 0 8px}
+.channel-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.live{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--yt);box-shadow:0 0 0 0 rgba(255,43,61,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,43,61,0)}100%{box-shadow:0 0 0 0 rgba(255,43,61,0)}}
+.channel-head small{color:var(--dim);font-size:13px}
+.channel-grid{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:16px}
+.ch{--c:#fff;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:24px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--line);overflow:hidden;transition:transform .35s var(--ease),border-color .35s}
+.ch:before{content:"";position:absolute;inset:auto -30% -60% -30%;height:120%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.12;transition:opacity .35s}
+.ch:hover{transform:translateY(-4px);border-color:var(--line-2)}
+.ch:hover:before{opacity:.24}
+.ch>*{position:relative}
+.ch svg{width:40px;height:40px}
+.ch-top{display:flex;align-items:center;justify-content:space-between}
+.ch-arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);font-size:14px;transition:background .3s,color .3s}
+.ch:hover .ch-arrow{background:#fff;color:#000}
+.ch-name{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:.02em}
+.ch-handle{font-size:13px;color:var(--muted)}
+.ch.fb{--c:var(--fb)}.ch.ig{--c:var(--ig)}
+.ch.yt{--c:var(--yt);padding:28px 30px;border-color:rgba(255,43,61,.35);background:linear-gradient(140deg,rgba(255,43,61,.16),rgba(255,255,255,.02) 55%,rgba(62,227,255,.08))}
+.ch.yt .ch-top svg{width:62px;height:44px}
+.ch.yt .ch-name{font-size:clamp(28px,3.4vw,42px);letter-spacing:.06em;line-height:1}
+.ch.yt .ch-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.ch.yt .btn{background:var(--yt);border-color:var(--yt);color:#fff}
+.ch.yt .btn:hover{background:#ff4757}
+.channel-note{margin-top:14px;color:var(--muted);font-size:14px;text-align:center}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding:84px 0 96px}
+.hero h1{font-family:var(--display);font-size:clamp(52px,7.6vw,104px);line-height:.92;letter-spacing:-.055em;margin:22px 0 26px;font-weight:700}
+.hero h1 .shine{background:linear-gradient(100deg,var(--lime) 0%,var(--cyan) 30%,#fff 45%,var(--lime) 60%,var(--cyan) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.hero-lead{max-width:540px;color:var(--muted);font-size:18px}
+.hero .buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:38px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:var(--display);font-size:30px;line-height:1;letter-spacing:-.03em}
+.stat span{font-size:13px;color:var(--muted)}
+.hero-art{position:relative;aspect-ratio:1;border-radius:28px;padding:1px;background:linear-gradient(140deg,rgba(166,255,61,.8),rgba(255,255,255,.08) 40%,rgba(62,227,255,.7));box-shadow:0 40px 120px -30px rgba(109,255,87,.45),0 0 0 1px rgba(0,0,0,.6);transform:perspective(1200px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .4s var(--ease)}
+.hero-art .frame{position:relative;width:100%;height:100%;border-radius:27px;overflow:hidden;isolation:isolate}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-art .frame:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7),transparent 38%);z-index:2;pointer-events:none}
+.hero-tag{position:absolute;left:20px;right:20px;bottom:20px;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 18px;border-radius:16px;background:rgba(10,14,11,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14)}
+.hero-tag strong{font-family:var(--display);font-size:16px;display:block;letter-spacing:.02em}
+.hero-tag small{font-size:12px;color:var(--muted)}
+.hero-badge{position:absolute;top:-16px;right:-16px;z-index:6;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line-2)}
+.hero-badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.hero-badge span{font-size:24px}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* bubbles (kept from original) */
+.hero-bubbles{position:absolute;inset:0;pointer-events:none;z-index:3}
+.bubble-zone{position:absolute;overflow:hidden}
+.bubble-zone.center{left:31%;top:17%;width:31%;height:48%;border-radius:24% 24% 16% 16%}
+.bubble-zone.left{left:1%;top:48%;width:22%;height:30%;border-radius:28% 28% 18% 18%}
+.bubble-zone.right-bottom{left:59%;top:48%;width:22%;height:27%;border-radius:28% 28% 18% 18%}
+.bubble-zone.right-top{left:80%;top:27%;width:19%;height:38%;border-radius:28% 28% 18% 18%}
+.bubble{position:absolute;bottom:-22px;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(235,255,220,.72),rgba(100,255,80,.42) 38%,rgba(35,255,45,.18) 68%,transparent 76%);border:1.5px solid rgba(210,255,190,.86);box-shadow:inset 0 0 6px rgba(225,255,205,.42),0 0 7px rgba(70,255,65,.72),0 0 15px rgba(40,255,45,.38);animation:bubbleRise linear infinite}
+.b1{width:9px;height:9px;left:8%;animation-duration:4.5s;animation-delay:-.4s}.b2{width:6px;height:6px;left:34%;animation-duration:4.1s;animation-delay:-.8s}.b3{width:8px;height:8px;left:61%;animation-duration:4.8s;animation-delay:-1s}.b4{width:5px;height:5px;left:82%;animation-duration:4.3s;animation-delay:-.55s}.b5{width:7px;height:7px;left:19%;animation-duration:4.4s;animation-delay:-.7s}.b6{width:5px;height:5px;left:48%;animation-duration:4s;animation-delay:-.45s}.b7{width:8px;height:8px;left:72%;animation-duration:4.7s;animation-delay:-.9s}.b8{width:5px;height:5px;left:90%;animation-duration:4.2s;animation-delay:-.3s}.b9{width:8px;height:8px;left:12%;animation-duration:4.6s;animation-delay:-.85s}.b10{width:5px;height:5px;left:40%;animation-duration:4.1s;animation-delay:-.5s}.b11{width:9px;height:9px;left:66%;animation-duration:4.9s;animation-delay:-1.05s}.b12{width:5px;height:5px;left:84%;animation-duration:4.3s;animation-delay:-.25s}.b13{width:7px;height:7px;left:15%;animation-duration:4.5s;animation-delay:-.65s}.b14{width:5px;height:5px;left:43%;animation-duration:4s;animation-delay:-.4s}.b15{width:8px;height:8px;left:69%;animation-duration:4.8s;animation-delay:-.95s}.b16{width:5px;height:5px;left:88%;animation-duration:4.4s;animation-delay:-.6s}
+@keyframes bubbleRise{0%{bottom:-22px;transform:translateX(0) scale(.72);opacity:0}10%{opacity:.72}55%{transform:translateX(5px) scale(1);opacity:.7}78%{transform:translateX(-4px) scale(.92);opacity:.48}100%{bottom:105%;transform:translateX(3px) scale(.7);opacity:0}}
+
+/* Marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;background:rgba(255,255,255,.015)}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:scroll 38s linear infinite;font-family:var(--display);font-size:clamp(20px,2.4vw,28px);font-weight:600;letter-spacing:-.01em;color:var(--dim);white-space:nowrap}
+.marquee-track span{display:inline-flex;align-items:center;gap:48px}
+.marquee-track span:after{content:"✦";color:var(--lime);font-size:.7em}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Sections */
+section.block{padding:110px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}
+.section-head h2{font-family:var(--display);font-size:clamp(38px,5.4vw,68px);line-height:1;letter-spacing:-.045em;margin-top:14px;font-weight:700}
+.section-head p{color:var(--muted);max-width:420px}
+.note{color:var(--muted);font-size:14px;text-align:center;margin-top:26px}
+
+/* NFT grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--bg-2);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
+.work:hover{transform:translateY(-6px);border-color:rgba(166,255,61,.4);box-shadow:0 30px 60px -30px rgba(166,255,61,.35)}
+.work .media-btn{display:block;width:100%;aspect-ratio:1;overflow:hidden;border:0;padding:0;background:#0d110e;cursor:zoom-in}
+.work .media-btn img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),filter .6s}
+.work:hover .media-btn img{transform:scale(1.06);filter:brightness(1.08)}
+.work-info{padding:18px 20px 20px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.work-info h3{font-family:var(--display);font-size:18px;line-height:1.25;letter-spacing:-.01em;font-weight:600}
+.work-info small{display:block;margin-top:5px;color:var(--muted);font-size:12.5px}
+.price-tag{display:inline-block;margin-top:9px;font-family:var(--display);font-weight:700;font-size:14px;color:var(--lime)}
+.edition{position:absolute;top:14px;left:14px;z-index:2;padding:6px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em;background:rgba(6,8,7,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14)}
+.utility{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 32px;border-radius:var(--radius);border:1px solid rgba(166,255,61,.25);background:linear-gradient(110deg,rgba(166,255,61,.1),rgba(62,227,255,.05))}
+.utility strong{font-family:var(--display);font-size:24px;letter-spacing:-.02em;display:block}
+.utility span{color:var(--muted)}
+
+/* Video */
+.media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.media{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:4/5}
+.media video{width:100%;height:100%;object-fit:contain;background:#000}
+.media-label{position:absolute;left:14px;top:14px;z-index:2;padding:6px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;background:rgba(6,8,7,.65);border:1px solid rgba(255,255,255,.14);pointer-events:none}
+.process{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+.process b{color:var(--text)}
+.gif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gif{aspect-ratio:3/5;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000}
+.gif video{width:100%;height:100%;object-fit:cover}
+.motion-loading{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(circle at 50% 40%,rgba(109,255,87,.18),transparent 60%),#0a0f0b;color:var(--muted);font-size:12px;letter-spacing:.2em;text-align:center;padding:20px}
+.motion-loading strong{color:var(--text)}
+.loader-ring{width:54px;height:54px;border:2px solid rgba(255,255,255,.12);border-top-color:var(--lime);border-right-color:var(--lime);border-radius:50%;animation:spin 1.2s linear infinite}
+
+/* More art (masonry) */
+.masonry{columns:4 240px;column-gap:14px}
+.masonry button{display:block;width:100%;margin:0 0 14px;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg-2);cursor:zoom-in;break-inside:avoid;transition:border-color .3s,transform .4s var(--ease)}
+.masonry button:hover{border-color:var(--line-2);transform:translateY(-3px)}
+.masonry img{width:100%;height:auto;transition:transform .7s var(--ease)}
+.masonry button:hover img{transform:scale(1.04)}
+.masonry-wrap.collapsed{max-height:1100px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
+.more-toggle{display:flex;justify-content:center;margin-top:10px}
+
+/* About */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.about-side{position:sticky;top:110px}
+.about-side h2{font-family:var(--display);font-size:clamp(38px,4.6vw,58px);line-height:1;letter-spacing:-.045em;margin:14px 0 24px}
+.about-side p{color:var(--muted);margin-bottom:16px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tools span{padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);font-size:13px;color:var(--text);background:var(--surface)}
+.timeline{position:relative;padding-left:34px}
+.timeline:before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--lime),var(--cyan) 70%,transparent)}
+.tl{position:relative;padding:0 0 34px}
+.tl:before{content:"";position:absolute;left:-34px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--lime);box-shadow:0 0 14px rgba(166,255,61,.5)}
+.tl.now:before{background:var(--lime)}
+.tl-year{font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.12em;color:var(--lime)}
+.tl p{margin-top:8px;color:#c9d2c8;font-size:16px}
+
+/* Commission */
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.price-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:26px;padding:32px 28px 28px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(170deg,rgba(255,255,255,.05),rgba(255,255,255,.012));transition:transform .35s var(--ease),border-color .35s}
+.price-card:hover{transform:translateY(-5px);border-color:var(--line-2)}
+.package-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;background:var(--surface-2);border:1px solid var(--line);margin-bottom:22px}
+.price-card h3{font-family:var(--display);font-size:24px;letter-spacing:-.025em;line-height:1.15}
+.package-label{margin:6px 0 16px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.price-card p{color:var(--muted);font-size:14.5px}
+.price-card ul{list-style:none;display:grid;gap:11px;margin-top:22px}
+.price-card li{display:flex;gap:11px;font-size:14px;color:#d5ddd4}
+.price-card li:before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:rgba(166,255,61,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a6ff3d' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat}
+.price-footer{border-top:1px solid var(--line);padding-top:22px}
+.price-caption{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.price{font-family:var(--display);font-size:38px;font-weight:700;letter-spacing:-.04em;line-height:1.1;margin:4px 0 22px}
+.price small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+.price-card .btn{width:100%}
+.price-card.popular{border-color:rgba(166,255,61,.55);background:linear-gradient(170deg,rgba(166,255,61,.12),rgba(255,255,255,.015) 60%);box-shadow:0 30px 80px -40px rgba(166,255,61,.55)}
+.popular-badge{position:absolute;top:-13px;right:24px;padding:6px 14px;border-radius:999px;background:var(--lime);color:#071003;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.price-card.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:56px;background:linear-gradient(120deg,rgba(62,227,255,.09),rgba(255,255,255,.015) 55%);border-color:rgba(62,227,255,.3)}
+.price-card.wide ul{margin-top:0}
+.price-card.wide .price-footer{margin-top:26px}
+
+/* Contact */
+.contact{position:relative;border-radius:32px;overflow:hidden;padding:80px 64px;border:1px solid var(--line);background:radial-gradient(600px 400px at 100% 0%,rgba(166,255,61,.18),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(62,227,255,.12),transparent 60%),var(--bg-2);display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end}
+.contact h2{font-family:var(--display);font-size:clamp(44px,6.4vw,88px);line-height:.92;letter-spacing:-.055em;margin-top:16px}
+.contact p{color:var(--muted);margin-top:22px;max-width:460px}
+.contact-links{display:flex;flex-direction:column}
+.contact-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line);font-family:var(--display);font-size:22px;font-weight:600;transition:padding .3s var(--ease),color .3s}
+.contact-links a:first-child{border-top:1px solid var(--line)}
+.contact-links a:hover{padding-left:14px;color:var(--lime)}
+.contact-links .ic{display:flex;align-items:center;gap:14px}
+.contact-links img{width:22px;height:22px;opacity:.9}
+.contact-links .arr{font-size:18px;color:var(--muted)}
+footer{padding:40px 0 48px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:4vmin;background:rgba(3,5,4,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid var(--line-2);background:rgba(255,255,255,.06);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center}
+.lb-btn:hover{background:rgba(255,255,255,.14)}
+.lb-close{top:20px;right:20px}.lb-prev{left:20px;top:50%;translate:0 -50%}.lb-next{right:20px;top:50%;translate:0 -50%}
+.lb-count{position:absolute;bottom:22px;left:50%;translate:-50% 0;font-size:13px;color:var(--muted)}
+
+/* Reveal */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media(max-width:1000px){
+  .hero{grid-template-columns:1fr;gap:56px;padding:56px 0 72px}
+  .hero-art{max-width:620px}
+  .about{grid-template-columns:1fr;gap:48px}.about-side{position:static}
+  .media-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing{grid-template-columns:1fr 1fr}
+  .price-card.wide{grid-template-columns:1fr;gap:26px}
+  .contact{grid-template-columns:1fr;padding:56px 36px;gap:40px}
+}
+@media(max-width:760px){
+  .navlinks a:not(.btn){display:none}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .work-info{flex-direction:column;align-items:flex-start;padding:14px}
+  .work-info h3{font-size:15px}
+  .section-head{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  section.block{padding:76px 0}
+  .utility{flex-direction:column;align-items:flex-start}
+  .channel-grid{grid-template-columns:1fr 1.5fr 1fr;gap:10px}
+  .ch{padding:16px 10px;align-items:center;text-align:center;gap:12px;justify-content:center}
+  .ch-top{justify-content:center}
+  .ch-arrow,.ch-handle,.ch-sub{display:none}
+  .ch svg{width:30px;height:30px}
+  .ch-name{font-size:13px}
+  .ch.yt{padding:18px 10px}
+  .ch.yt .ch-top svg{width:44px;height:31px}
+  .ch.yt .ch-name{font-size:18px}
+  .ch.yt .ch-bottom{flex-direction:column;align-items:center;gap:10px}
+  .ch.yt .btn{padding:8px 14px;font-size:12px}
+  .channel-head small{display:none}
+  .stats{gap:24px}
+  .stat b{font-size:24px}
+  .pricing{grid-template-columns:1fr}
+  .gif-grid{gap:10px}
+  .masonry{columns:2;column-gap:10px}.masonry button{margin-bottom:10px}
+  .contact{padding:44px 24px;border-radius:24px}
+  .contact-links a{font-size:19px}
+  .hero-badge{width:84px;height:84px;top:-12px;right:-8px}
+  .lb-prev,.lb-next{top:auto;bottom:14px;translate:none}
+}
+@media(max-width:420px){.wrap{width:calc(100% - 28px)}.media-grid{gap:10px}.hero-tag{left:12px;right:12px;bottom:12px;padding:10px 10px 10px 14px}.hero-tag strong{font-size:14px}.stats{grid-template-columns:repeat(3,1fr);gap:14px}.stat span{font-size:12px;line-height:1.35;display:block;margin-top:4px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="logo" href="#"><span class="logo-text">ARSLANCYAN</span></a><div class="navlinks"><a href="#work">Artwork</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></div></header>
-<main>
-<section class="youtube-channels wrap" aria-label="Cyanbloxy social channels"><div class="youtube-channel-grid"><a class="youtube-channel social-facebook" href="https://web.facebook.com/cyanbloxy" target="_blank" rel="noopener noreferrer" aria-label="Visit Cyanbloxy on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877f2" d="M24 12a12 12 0 1 0-13.875 11.85v-8.38H7.08V12h3.045V9.35c0-3 1.79-4.66 4.52-4.66 1.31 0 2.68.23 2.68.23v2.95h-1.51c-1.49 0-1.95.93-1.95 1.88V12h3.32l-.53 3.47h-2.79v8.38A12 12 0 0 0 24 12Z"/></svg><span>FACEBOOK</span></a><a class="youtube-channel" href="https://www.youtube.com/@cyanbloxy" target="_blank" rel="noopener noreferrer" aria-label="Visit Cyanbloxy on YouTube"><svg viewBox="0 0 24 17" aria-hidden="true"><path fill="#ff0033" d="M23.5 2.7a3 3 0 0 0-2.1-2.1C19.5 0 12 0 12 0S4.5 0 2.6.6A3 3 0 0 0 .5 2.7 31 31 0 0 0 0 8.5a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 17 12 17 12 17s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-5.8 31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 12.1 6.2-3.6-6.2-3.6Z"/></svg><span>CYANBLOXY</span></a><a class="youtube-channel social-instagram" href="https://www.instagram.com/cyanbloxy/" target="_blank" rel="noopener noreferrer" aria-label="Visit Cyanbloxy on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#d62976" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#d62976" stroke-width="2.2"/><circle cx="17.6" cy="6.7" r="1.25" fill="#d62976"/></svg><span>INSTAGRAM</span></a></div></section>
-<div class="youtube-divider wrap" aria-hidden="true"></div>
-<section class="hero wrap" style="border-top:0"><div><div class="eyebrow">Digital Artist · Memes · NFT · Illustrator · Animator</div><h1>WHERE IDEAS<br>COME TO LIFE.</h1><p>Creating characters, illustrations, memes and animation inspired by culture, communities and the endless possibilities of digital art.</p><div class="buttons"><a class="btn primary" href="#work">View my work ↓</a><a class="btn" href="#commission">Open for commission</a></div></div>
-<div class="hero-side"><div class="hero-art" aria-label="KEK ALPHA LAB artwork"><div class="hero-bubbles" aria-hidden="true"><div class="bubble-zone center"><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><span class="bubble b4"></span></div><div class="bubble-zone left"><span class="bubble b5"></span><span class="bubble b6"></span><span class="bubble b7"></span><span class="bubble b8"></span></div><div class="bubble-zone right-bottom"><span class="bubble b9"></span><span class="bubble b10"></span><span class="bubble b11"></span><span class="bubble b12"></span></div><div class="bubble-zone right-top"><span class="bubble b13"></span><span class="bubble b14"></span><span class="bubble b15"></span><span class="bubble b16"></span></div></div><img src="images/Untitled1348 (4).jpg" alt="KEK ALPHA LAB artwork"><div class="hero-nft-text"><div><strong>KEK ALPHA LAB</strong><small>Digital Art · NFT 1/1</small></div><a href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7315" target="_blank" rel="noopener">Buy NFT ↗</a></div></div></div></section>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top" aria-label="ARSLANCYAN home"><img src="images/web/avatar.webp" alt="" width="36" height="36">ARSLANCYAN</a>
+  <div class="navlinks"><a href="#work">Artwork</a><a href="#timelapse">Timelapse</a><a href="#about">About</a><a href="#commission">Commission</a><a class="btn primary sm" href="#contact">Let's talk</a></div>
+</nav></div></header>
 
-<section id="work"><div class="wrap"><div class="section-head"><h2>NFTs Art</h2><p>Six featured artworks from my collection.</p></div><div class="grid"><article class="work"><div class="placeholder"><img src="images/art-1.jpg" alt="Welcome Player to Kraken's Pier"></div><div class="info"><strong>Welcome Player to Kraken's Pier</strong><br><small>Digital Art · NFT (1/7 copy art) · 0.005 ETH/piece</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7312" target="_blank">Buy NFT ↗</a></div></article><article class="work"><div class="placeholder"><img src="images/art-2.jpg" alt="Kek Beach"></div><div class="info"><strong>Kek Beach</strong><br><small>Digital Art · NFT (1/7 copy art) · 0.005 ETH/piece</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7313" target="_blank">Buy NFT ↗</a></div></article><article class="work"><div class="placeholder"><img src="images/art-3.jpg" alt="The Forgotten Gate"></div><div class="info"><strong>The Forgotten Gate</strong><br><small>Digital Art · NFT (1/7 copy art) · 0.005 ETH/piece</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7314" target="_blank">Buy NFT ↗</a></div></article><article class="work"><div class="placeholder"><img src="images/art-4.jpg" alt="PONKE GANG"></div><div class="info"><strong>PONKE GANG</strong><br><small>Digital Art · NFT (1/1 art) · 0.02 ETH</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/1" target="_blank">Buy NFT ↗</a></div></article><article class="work"><div class="placeholder"><img src="images/art-5.jpg" alt="MEMES IN SOLANA SPACE"></div><div class="info"><strong>MEMES IN SOLANA SPACE</strong><br><small>Digital Art · NFT (1/1 art) · 0.02 ETH</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/3" target="_blank">Buy NFT ↗</a></div></article><article class="work"><div class="placeholder"><img src="images/art-6.jpg" alt="THE KRAKEN'S CREW"></div><div class="info"><strong>THE KRAKEN'S CREW</strong><br><small>Digital Art · NFT (1/1 art) · 0.02 ETH</small><br><a class="nft-btn" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/2" target="_blank">Buy NFT ↗</a></div></article></div></div></section>
-<div class="utility-note"><strong>ART is utility.</strong><span>Buy NFT as a way to support the artist and help me continue creating new artwork.</span></div>
-<section><div class="wrap"><div class="section-head"><h2>Timelapse</h2><p>Watch selected artworks come to life from sketch to finished illustration.</p></div><div class="media-grid"><div class="media"><video controls preload="metadata" poster="images/timelapse-1.jpg"><source src="videos/timelapse-1.mp4" type="video/mp4"></video><span class="media-label">Timelapse 01</span></div><div class="media"><video controls preload="metadata" poster="images/timelapse-2.jpg"><source src="videos/timelapse-2.mp4" type="video/mp4"></video><span class="media-label">Timelapse 02</span></div><div class="media"><video controls preload="metadata" poster="images/timelapse-3.jpg"><source src="videos/timelapse-3.mp4" type="video/mp4"></video><span class="media-label">Timelapse 03</span></div><div class="media"><video controls preload="metadata" poster="images/timelapse-4.jpg"><source src="videos/timelapse-4.mp4" type="video/mp4"></video><span class="media-label">Timelapse 04</span></div></div><p class="process-note">All artwork was created in ibisPaint X. Every piece was drawn entirely by hand, using only my finger — no pen or stylus.</p></div></section>
-<section><div class="wrap"><div class="section-head"><h2>GIF & Motion</h2><p>Short loops, animated memes and motion experiments</p></div><div class="gif-grid"><div class="gif"><video controls playsinline preload="metadata"><source src="videos/X2Twitter.com_htBCxJnKSBtCdgw8_570p.mp4" type="video/mp4"></video></div><div class="gif"><video controls playsinline preload="metadata"><source src="videos/X2Twitter.com_ie0JYSHOw6eqxgou_570p.mp4" type="video/mp4"></video></div><div class="gif"><div class="motion-loading"><span class="loader-ring"></span><strong>WORK ON PROGRESS</strong></div></div></div><p class="process-note">: I forgot to save the original GIF files, and I’ll be creating more original animations in the future :</p></div></section>
-<section id="more-art"><div class="wrap"><div class="section-head"><h2>More Art</h2><p>Explore more of my previous work, experiments and illustrations.</p></div><div class="more-grid"><div class="thumb"><img src="images/more-1.jpg" alt="More artwork 1"></div><div class="thumb"><img src="images/more-2.jpg" alt="More artwork 2"></div><div class="thumb"><img src="images/more-3.jpg" alt="More artwork 3"></div><div class="thumb"><img src="images/more-4.jpg" alt="More artwork 4"></div><div class="thumb"><img src="images/more-5.jpg" alt="More artwork 5"></div><div class="thumb"><img src="images/more-6.jpg" alt="More artwork 6"></div><div class="thumb"><img src="images/more-7.jpg" alt="More artwork 7"></div><div class="thumb"><img src="images/more-8.jpg" alt="More artwork 8"></div><div class="thumb"><img src="images/more-9.jpg" alt="More artwork 9"></div><div class="thumb"><img src="images/more-10.jpg" alt="More artwork 10"></div><div class="thumb"><img src="images/more-11.jpg" alt="More artwork 11"></div><div class="thumb"><img src="images/more-12.jpg" alt="More artwork 12"></div><div class="thumb"><img src="images/more-13.jpg" alt="More artwork 13"></div><div class="thumb"><img src="images/more-14.jpg" alt="More artwork 14"></div><div class="thumb"><img src="images/more-15.jpg" alt="More artwork 15"></div><div class="thumb"><img src="images/more-16.jpg" alt="More artwork 16"></div><div class="thumb"><img src="images/more-17.jpg" alt="More artwork 17"></div><div class="thumb"><img src="images/more-18.jpg" alt="More artwork 18"></div><div class="thumb"><img src="images/more-19.jpg" alt="More artwork 19"></div><div class="thumb"><img src="images/more-20.jpg" alt="More artwork 20"></div><div class="thumb"><img src="images/more-21.jpg" alt="More artwork 21"></div><div class="thumb"><img src="images/more-22.jpg" alt="More artwork 22"></div><div class="thumb"><img src="images/more-23.jpg" alt="More artwork 23"></div><div class="thumb"><img src="images/more-24.jpg" alt="More artwork 24"></div><div class="thumb"><img src="images/more-25.jpg" alt="More artwork 25"></div><div class="thumb"><img src="images/more-26.jpg" alt="More artwork 26"></div><div class="thumb"><img src="images/more-27.jpg" alt="More artwork 27"></div><div class="thumb"><img src="images/more- 28.jpg" alt="More artwork 28"></div><div class="thumb"><img src="images/more- 29.jpg" alt="More artwork 29"></div><div class="thumb"><img src="images/more-30.jpg" alt="More artwork 30"></div></div><p class="process-note">A selection of previous work, including commissioned pieces and personal projects.</p></div></section>
-<section id="about"><div class="wrap about"><div><div class="eyebrow">ABOUT</div><h3>My Journey Through Digital Art</h3></div><div><div class="about-text-box"><p>I'm ARSLANCYAN, a digital artist creating illustrations, character art, memes and animation for online communities, brands and independent projects.</p><p>My work combines expressive characters, clean line art, humor and bold color to create visuals that are easy to recognize and fun to remember.</p><p>All of my artwork is created using ibisPaint X on a Huawei tablet, drawn entirely with my finger.</p><p>My journey so far started in 2021, when I created my own 1/1 NFT collection, but it failed. Because of that experience, I probably still don't fully understand NFTs, and I'm still a beginner in crypto. I once sent almost $1,000 to the wrong place because I didn't understand wallet addresses and crypto networks.</p><p>In 2022, I took a break for a few months. When I started again in 2023, I tried to build ARSLANCYAN. At that time, I created art for the MAD project. Not long after, around March–April, I saw an opportunity to support Ponke. Things went really well, and I was able to make a living from my artwork while receiving lots of commissions. That period lasted for two years. At the end of December 2025, I took on a project that required a lot of time and energy. Although the results were good, the effort ultimately wasn't worth it.</p><p>While supporting Ponke, I also made drawings whenever I had free time. Over time, engagement dropped drastically, alongside Bitcoin's price, and the crypto economy became difficult for memecoin artists like me.</p><p>In 2026, starting in August, I began trying to support Pepecoin, an OG project that started in 2016. And that's where I am today.</p></div></div></div></section>
-<section id="commission"><div class="wrap"><div class="section-head"><h2>Open Commission</h2><p>Creative services for meme coin communities, creators and brands.</p></div><div class="pricing">
-<div class="price-card"><div><div class="package-icon" aria-hidden="true">🎭</div><h3>Sticker Pack</h3><div class="package-label">For Communities</div><p>Expressive sticker sets built for Telegram, Discord and wherever your community lives. Meme-ready, instantly recognizable.</p><ul><li>Custom character per sticker</li><li>Delivered in PNG &amp; TGS formats</li><li>Priced per sticker, flexible quantity</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$12<small>/sticker</small></div><a class="commission-cta" href="https://t.me/arslancyan" target="_blank" rel="noopener">Order a pack ↗</a></div></div>
-<div class="price-card popular"><span class="popular-badge">Most Popular</span><div><div class="package-icon" aria-hidden="true">🚀</div><h3>Full Launch Package</h3><div class="package-label">For Meme Coins</div><p>Everything a meme coin needs to go from idea to deploy — daily artworks, identity, character creation, handled end to end.</p><ul><li>Full PFP + banner for X &amp; Dexscreener</li><li>Logo &amp; 10 stickers for your community</li><li>Pack of 10 memes</li><li>Daily artwork production</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$800</div><a class="commission-cta" href="https://t.me/arslancyan" target="_blank" rel="noopener">Plan your launch ↗</a></div></div>
-<div class="price-card"><div><div class="package-icon" aria-hidden="true">🖼️</div><h3>Art Commission</h3><div class="package-label">Custom Pieces</div><p>A custom character or illustration made for your project — PFP, banner art, or standalone piece in any of my styles.</p><ul><li>Concept + 1 revision round</li><li>High-res file delivery</li><li>Delivered in 3–5 days</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$100</div><a class="commission-cta" href="https://t.me/arslancyan" target="_blank" rel="noopener">Start a commission ↗</a></div></div>
-<div class="price-card wide"><div><div class="package-icon" aria-hidden="true">😎</div><h3>PFP Projects</h3><div class="package-label">Full Collection Creation</div><p>From concept to ready-to-deploy: all the traits you want, any style, with full branding. Delivered fast — 4 to 10 days depending on supply and trait count.</p></div><div><ul><li>Full PFP collection — all traits you want</li><li>Any style: cartoon, pixel, glitch, dark fantasy...</li><li>Branding: logo, banners, X &amp; Dexscreener identity</li><li>Ready to deploy — metadata, IPFS, everything</li><li>Delivered in 4–10 days depending on supply &amp; traits</li></ul><div class="price-footer"><div class="price-caption">From</div><div class="price">$1,999</div><a class="commission-cta" href="https://t.me/arslancyan" target="_blank" rel="noopener">Discuss your collection ↗</a></div></div></div>
-</div><p class="commission-note" style="margin-top:22px;text-align:center;color:#625873;font-size:13px;">Prices are for reference only and are open to negotiation depending on your project’s needs.</p></div></section>
-<section id="contact"><div class="wrap contact"><div><div class="eyebrow">LET'S CREATE SOMETHING GREAT</div><h2>HAVE A PROJECT IN MIND?</h2><p>Get in touch through my contacts here, and let\'s discuss how we can bring your vision to life.</p></div><div class="contact-links"><a href="https://t.me/arslancyan" target="_blank"><span>Telegram</span><img src="https://cdn.simpleicons.org/telegram/111113" alt="Telegram"></a><a href="https://opensea.io/arslancyan" target="_blank"><span>OpenSea</span><img src="https://cdn.simpleicons.org/opensea/111113" alt="OpenSea"></a><a href="https://x.com/arslancyan" target="_blank"><span>X / Twitter</span><img src="https://cdn.simpleicons.org/x/111113" alt="X"></a></div></div></section>
-</main><footer class="wrap"><span>© 2026 ARSLANCYAN</span><span>Digital Artist - Since 2022</span></footer>
-</body></html>
+<main id="top">
+<!-- CYANBLOXY channel -->
+<section class="channel wrap" aria-label="CYANBLOXY channels">
+  <div class="channel-head"><span class="live"><i></i>Now building · CYANBLOXY</span><small>Follow the new channel on every platform</small></div>
+  <div class="channel-grid">
+    <a class="ch fb" href="https://web.facebook.com/cyanbloxy" target="_blank" rel="noopener noreferrer" aria-label="CYANBLOXY on Facebook">
+      <div class="ch-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877f2" d="M24 12a12 12 0 1 0-13.875 11.85v-8.38H7.08V12h3.045V9.35c0-3 1.79-4.66 4.52-4.66 1.31 0 2.68.23 2.68.23v2.95h-1.51c-1.49 0-1.95.93-1.95 1.88V12h3.32l-.53 3.47h-2.79v8.38A12 12 0 0 0 24 12Z"/><path fill="#fff" d="m16.67 15.47.53-3.47h-3.32V9.75c0-.95.46-1.88 1.95-1.88h1.51V4.92s-1.37-.23-2.68-.23c-2.73 0-4.52 1.66-4.52 4.66V12H7.08v3.47h3.05v8.38a12.1 12.1 0 0 0 3.75 0v-8.38h2.79Z"/></svg><span class="ch-arrow">↗</span></div>
+      <div><div class="ch-name">Facebook</div><div class="ch-handle">@cyanbloxy</div></div>
+    </a>
+    <a class="ch yt" href="https://www.youtube.com/@cyanbloxy" target="_blank" rel="noopener noreferrer" aria-label="CYANBLOXY on YouTube">
+      <div class="ch-top"><svg viewBox="0 0 24 17" aria-hidden="true"><path fill="#ff0033" d="M23.5 2.7a3 3 0 0 0-2.1-2.1C19.5 0 12 0 12 0S4.5 0 2.6.6A3 3 0 0 0 .5 2.7 31 31 0 0 0 0 8.5a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 17 12 17 12 17s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-5.8 31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 12.1 6.2-3.6-6.2-3.6Z"/></svg><span class="ch-arrow">↗</span></div>
+      <div class="ch-bottom"><div><div class="ch-handle">YouTube channel · @cyanbloxy</div><div class="ch-name">CYANBLOXY</div></div><span class="btn sm">Subscribe</span></div>
+    </a>
+    <a class="ch ig" href="https://www.instagram.com/cyanbloxy/" target="_blank" rel="noopener noreferrer" aria-label="CYANBLOXY on Instagram">
+      <div class="ch-top"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="17.6" cy="6.5" r="1.3" fill="#d62976"/></svg><span class="ch-arrow">↗</span></div>
+      <div><div class="ch-name">Instagram</div><div class="ch-handle">@cyanbloxy</div></div>
+    </a>
+  </div>
+</section>
+
+<!-- Hero -->
+<section class="hero wrap">
+  <div class="reveal">
+    <span class="eyebrow">Digital Artist · Memes · NFT · Illustrator · Animator</span>
+    <h1>WHERE IDEAS<br><span class="shine">COME TO LIFE.</span></h1>
+    <p class="hero-lead">Creating characters, illustrations, memes and animation inspired by culture, communities and the endless possibilities of digital art.</p>
+    <div class="buttons"><a class="btn primary" href="#work">View my work ↓</a><a class="btn" href="#commission">Open for commission</a></div>
+    <div class="stats"><div class="stat"><b>2021</b><span>Creating since</span></div><div class="stat"><b>37</b><span>Artworks showcased</span></div><div class="stat"><b>100%</b><span>Hand-drawn, by finger</span></div></div>
+  </div>
+  <div class="hero-art reveal" id="heroArt">
+    <div class="hero-badge" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text fill="#9aa59b" font-size="9.5" font-weight="700" letter-spacing="3.2" font-family="Space Grotesk"><textPath href="#circ">NFT 1/1 · KEK ALPHA LAB · ARSLANCYAN ·</textPath></text></svg><span>🧪</span></div>
+    <div class="frame">
+      <div class="hero-bubbles" aria-hidden="true"><div class="bubble-zone center"><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><span class="bubble b4"></span></div><div class="bubble-zone left"><span class="bubble b5"></span><span class="bubble b6"></span><span class="bubble b7"></span><span class="bubble b8"></span></div><div class="bubble-zone right-bottom"><span class="bubble b9"></span><span class="bubble b10"></span><span class="bubble b11"></span><span class="bubble b12"></span></div><div class="bubble-zone right-top"><span class="bubble b13"></span><span class="bubble b14"></span><span class="bubble b15"></span><span class="bubble b16"></span></div></div>
+      <img src="images/web/hero.webp" alt="KEK ALPHA LAB artwork" width="1400" height="1400" fetchpriority="high">
+      <div class="hero-tag"><div><strong>KEK ALPHA LAB</strong><small>Digital Art · NFT 1/1</small></div><a class="btn primary sm" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7315" target="_blank" rel="noopener">Buy NFT ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Character Art</span><span>Meme Coins</span><span>NFT 1/1</span><span>Sticker Packs</span><span>PFP Collections</span><span>Animation</span><span>Illustration</span><span>CYANBLOXY</span>
+  <span>Character Art</span><span>Meme Coins</span><span>NFT 1/1</span><span>Sticker Packs</span><span>PFP Collections</span><span>Animation</span><span>Illustration</span><span>CYANBLOXY</span>
+</div></div>
+
+<!-- NFTs -->
+<section class="block" id="work"><div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">Collection</span><h2>NFTs Art</h2></div><p>Six featured artworks from my collection. Tap any piece to view it in full resolution.</p></div>
+  <div class="grid">
+    <article class="work reveal"><span class="edition">1/7 EDITION</span><button class="media-btn" type="button" data-full="images/art-1.jpg" data-group="nft" aria-label="View Welcome Player to Kraken's Pier full size"><img src="images/web/art-1.webp" alt="Welcome Player to Kraken's Pier" width="1000" height="1000" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>Welcome Player to Kraken's Pier</h3><small>Digital Art · NFT (1/7 copy art)</small><span class="price-tag">0.005 ETH / piece</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7312" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+    <article class="work reveal"><span class="edition">1/7 EDITION</span><button class="media-btn" type="button" data-full="images/art-2.jpg" data-group="nft" aria-label="View Kek Beach full size"><img src="images/web/art-2.webp" alt="Kek Beach" width="1000" height="1000" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>Kek Beach</h3><small>Digital Art · NFT (1/7 copy art)</small><span class="price-tag">0.005 ETH / piece</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7313" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+    <article class="work reveal"><span class="edition">1/7 EDITION</span><button class="media-btn" type="button" data-full="images/art-3.jpg" data-group="nft" aria-label="View The Forgotten Gate full size"><img src="images/web/art-3.webp" alt="The Forgotten Gate" width="1000" height="945" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>The Forgotten Gate</h3><small>Digital Art · NFT (1/7 copy art)</small><span class="price-tag">0.005 ETH / piece</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x21ec102c3688e9ea05605545216ebc9a21461d81/7314" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+    <article class="work reveal"><span class="edition">1/1 ORIGINAL</span><button class="media-btn" type="button" data-full="images/art-4.jpg" data-group="nft" aria-label="View PONKE GANG full size"><img src="images/web/art-4.webp" alt="PONKE GANG" width="1000" height="1000" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>PONKE GANG</h3><small>Digital Art · NFT (1/1 art)</small><span class="price-tag">0.02 ETH</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/1" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+    <article class="work reveal"><span class="edition">1/1 ORIGINAL</span><button class="media-btn" type="button" data-full="images/art-5.jpg" data-group="nft" aria-label="View MEMES IN SOLANA SPACE full size"><img src="images/web/art-5.webp" alt="MEMES IN SOLANA SPACE" width="1000" height="1000" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>MEMES IN SOLANA SPACE</h3><small>Digital Art · NFT (1/1 art)</small><span class="price-tag">0.02 ETH</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/3" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+    <article class="work reveal"><span class="edition">1/1 ORIGINAL</span><button class="media-btn" type="button" data-full="images/art-6.jpg" data-group="nft" aria-label="View THE KRAKEN'S CREW full size"><img src="images/web/art-6.webp" alt="THE KRAKEN'S CREW" width="1000" height="1000" loading="lazy" decoding="async"></button><div class="work-info"><div><h3>THE KRAKEN'S CREW</h3><small>Digital Art · NFT (1/1 art)</small><span class="price-tag">0.02 ETH</span></div><a class="btn sm" href="https://opensea.io/item/ethereum/0x971004fbc691d567d515f15003c8b4090d648773/2" target="_blank" rel="noopener">Buy NFT ↗</a></div></article>
+  </div>
+  <div class="utility reveal"><div><strong>ART is utility.</strong><span>Buy NFT as a way to support the artist and help me continue creating new artwork.</span></div><a class="btn" href="https://opensea.io/arslancyan" target="_blank" rel="noopener">View on OpenSea ↗</a></div>
+</div></section>
+
+<!-- Timelapse -->
+<section class="block" id="timelapse" style="padding-top:0"><div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">Process</span><h2>Timelapse</h2></div><p>Watch selected artworks come to life from sketch to finished illustration.</p></div>
+  <div class="media-grid">
+    <div class="media reveal"><span class="media-label">TIMELAPSE 01</span><video controls playsinline preload="none" poster="images/timelapse-1.jpg"><source src="videos/timelapse-1.mp4" type="video/mp4"></video></div>
+    <div class="media reveal"><span class="media-label">TIMELAPSE 02</span><video controls playsinline preload="none" poster="images/timelapse-2.jpg"><source src="videos/timelapse-2.mp4" type="video/mp4"></video></div>
+    <div class="media reveal"><span class="media-label">TIMELAPSE 03</span><video controls playsinline preload="none" poster="images/timelapse-3.jpg"><source src="videos/timelapse-3.mp4" type="video/mp4"></video></div>
+    <div class="media reveal"><span class="media-label">TIMELAPSE 04</span><video controls playsinline preload="none" poster="images/timelapse-4.jpg"><source src="videos/timelapse-4.mp4" type="video/mp4"></video></div>
+  </div>
+  <p class="process reveal">✍️ <span>All artwork was created in <b>ibisPaint X</b>. Every piece was drawn entirely by hand, using only my finger — no pen or stylus.</span></p>
+</div></section>
+
+<!-- Motion -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">Animation</span><h2>GIF &amp; Motion</h2></div><p>Short loops, animated memes and motion experiments.</p></div>
+  <div class="gif-grid">
+    <div class="gif reveal"><video controls playsinline preload="none" poster="images/motion-1.jpg"><source src="videos/X2Twitter.com_htBCxJnKSBtCdgw8_570p.mp4" type="video/mp4"></video></div>
+    <div class="gif reveal"><video controls playsinline preload="none" poster="images/motion-2.jpg"><source src="videos/X2Twitter.com_ie0JYSHOw6eqxgou_570p.mp4" type="video/mp4"></video></div>
+    <div class="gif reveal"><div class="motion-loading"><span class="loader-ring"></span><strong>WORK IN PROGRESS</strong><span>New animation coming soon</span></div></div>
+  </div>
+  <p class="note">I forgot to save the original GIF files, and I’ll be creating more original animations in the future.</p>
+</div></section>
+
+<!-- More art -->
+<section class="block" id="more-art" style="padding-top:0"><div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">Archive</span><h2>More Art</h2></div><p>Explore more of my previous work, experiments and illustrations, including commissioned pieces and personal projects.</p></div>
+  <div class="masonry-wrap collapsed" id="masonry"><div class="masonry">
+    <button type="button" data-full="images/more-1.jpg" data-group="more" aria-label="View artwork 1 full size"><img src="images/web/more-1.webp" alt="More artwork 1" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-2.jpg" data-group="more" aria-label="View artwork 2 full size"><img src="images/web/more-2.webp" alt="More artwork 2" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-3.jpg" data-group="more" aria-label="View artwork 3 full size"><img src="images/web/more-3.webp" alt="More artwork 3" width="419" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-4.jpg" data-group="more" aria-label="View artwork 4 full size"><img src="images/web/more-4.webp" alt="More artwork 4" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-5.jpg" data-group="more" aria-label="View artwork 5 full size"><img src="images/web/more-5.webp" alt="More artwork 5" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-6.jpg" data-group="more" aria-label="View artwork 6 full size"><img src="images/web/more-6.webp" alt="More artwork 6" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-7.jpg" data-group="more" aria-label="View artwork 7 full size"><img src="images/web/more-7.webp" alt="More artwork 7" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-8.jpg" data-group="more" aria-label="View artwork 8 full size"><img src="images/web/more-8.webp" alt="More artwork 8" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-9.jpg" data-group="more" aria-label="View artwork 9 full size"><img src="images/web/more-9.webp" alt="More artwork 9" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-10.jpg" data-group="more" aria-label="View artwork 10 full size"><img src="images/web/more-10.webp" alt="More artwork 10" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-11.jpg" data-group="more" aria-label="View artwork 11 full size"><img src="images/web/more-11.webp" alt="More artwork 11" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-12.jpg" data-group="more" aria-label="View artwork 12 full size"><img src="images/web/more-12.webp" alt="More artwork 12" width="640" height="360" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-13.jpg" data-group="more" aria-label="View artwork 13 full size"><img src="images/web/more-13.webp" alt="More artwork 13" width="640" height="360" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-14.jpg" data-group="more" aria-label="View artwork 14 full size"><img src="images/web/more-14.webp" alt="More artwork 14" width="640" height="360" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-15.jpg" data-group="more" aria-label="View artwork 15 full size"><img src="images/web/more-15.webp" alt="More artwork 15" width="640" height="434" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-16.jpg" data-group="more" aria-label="View artwork 16 full size"><img src="images/web/more-16.webp" alt="More artwork 16" width="235" height="360" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-17.jpg" data-group="more" aria-label="View artwork 17 full size"><img src="images/web/more-17.webp" alt="More artwork 17" width="360" height="360" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-18.jpg" data-group="more" aria-label="View artwork 18 full size"><img src="images/web/more-18.webp" alt="More artwork 18" width="455" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-19.jpg" data-group="more" aria-label="View artwork 19 full size"><img src="images/web/more-19.webp" alt="More artwork 19" width="474" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-20.jpg" data-group="more" aria-label="View artwork 20 full size"><img src="images/web/more-20.webp" alt="More artwork 20" width="432" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-21.jpg" data-group="more" aria-label="View artwork 21 full size"><img src="images/web/more-21.webp" alt="More artwork 21" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-22.jpg" data-group="more" aria-label="View artwork 22 full size"><img src="images/web/more-22.webp" alt="More artwork 22" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-23.jpg" data-group="more" aria-label="View artwork 23 full size"><img src="images/web/more-23.webp" alt="More artwork 23" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-24.jpg" data-group="more" aria-label="View artwork 24 full size"><img src="images/web/more-24.webp" alt="More artwork 24" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-25.jpg" data-group="more" aria-label="View artwork 25 full size"><img src="images/web/more-25.webp" alt="More artwork 25" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-26.jpg" data-group="more" aria-label="View artwork 26 full size"><img src="images/web/more-26.webp" alt="More artwork 26" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-27.jpg" data-group="more" aria-label="View artwork 27 full size"><img src="images/web/more-27.webp" alt="More artwork 27" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-%2028.jpg" data-group="more" aria-label="View artwork 28 full size"><img src="images/web/more-28.webp" alt="More artwork 28" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-%2029.jpg" data-group="more" aria-label="View artwork 29 full size"><img src="images/web/more-29.webp" alt="More artwork 29" width="640" height="640" loading="lazy" decoding="async"></button>
+    <button type="button" data-full="images/more-30.jpg" data-group="more" aria-label="View artwork 30 full size"><img src="images/web/more-30.webp" alt="More artwork 30" width="360" height="360" loading="lazy" decoding="async"></button>
+  </div></div>
+  <div class="more-toggle"><button class="btn" id="moreToggle" type="button" aria-controls="masonry" aria-expanded="false">Show all 30 artworks ↓</button></div>
+</div></section>
+
+<!-- About -->
+<section class="block" id="about" style="padding-top:0"><div class="wrap about">
+  <div class="about-side reveal">
+    <span class="eyebrow">About</span>
+    <h2>My Journey Through <span class="grad">Digital Art</span></h2>
+    <p>I'm ARSLANCYAN, a digital artist creating illustrations, character art, memes and animation for online communities, brands and independent projects.</p>
+    <p>My work combines expressive characters, clean line art, humor and bold color to create visuals that are easy to recognize and fun to remember.</p>
+    <p>All of my artwork is created using ibisPaint X on a Huawei tablet, drawn entirely with my finger.</p>
+    <div class="tools"><span>ibisPaint X</span><span>Huawei tablet</span><span>Finger-drawn</span><span>Ethereum NFTs</span></div>
+  </div>
+  <div class="timeline">
+    <div class="tl reveal"><div class="tl-year">2021</div><p>My journey so far started in 2021, when I created my own 1/1 NFT collection, but it failed. Because of that experience, I probably still don't fully understand NFTs, and I'm still a beginner in crypto. I once sent almost $1,000 to the wrong place because I didn't understand wallet addresses and crypto networks.</p></div>
+    <div class="tl reveal"><div class="tl-year">2022 — 2023</div><p>In 2022, I took a break for a few months. When I started again in 2023, I tried to build ARSLANCYAN. At that time, I created art for the MAD project. Not long after, around March–April, I saw an opportunity to support Ponke. Things went really well, and I was able to make a living from my artwork while receiving lots of commissions. That period lasted for two years.</p></div>
+    <div class="tl reveal"><div class="tl-year">2025</div><p>At the end of December 2025, I took on a project that required a lot of time and energy. Although the results were good, the effort ultimately wasn't worth it.</p><p>While supporting Ponke, I also made drawings whenever I had free time. Over time, engagement dropped drastically, alongside Bitcoin's price, and the crypto economy became difficult for memecoin artists like me.</p></div>
+    <div class="tl now reveal"><div class="tl-year">2026 — Now</div><p>In 2026, starting in August, I began trying to support Pepecoin, an OG project that started in 2016. And that's where I am today.</p></div>
+  </div>
+</div></section>
+
+<!-- Commission -->
+<section class="block" id="commission" style="padding-top:0"><div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">Services</span><h2>Open Commission</h2></div><p>Creative services for meme coin communities, creators and brands.</p></div>
+  <div class="pricing">
+    <div class="price-card reveal"><div><div class="package-icon" aria-hidden="true">🎭</div><h3>Sticker Pack</h3><div class="package-label">For Communities</div><p>Expressive sticker sets built for Telegram, Discord and wherever your community lives. Meme-ready, instantly recognizable.</p><ul><li>Custom character per sticker</li><li>Delivered in PNG &amp; TGS formats</li><li>Priced per sticker, flexible quantity</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$12<small> / sticker</small></div><a class="btn" href="https://t.me/arslancyan" target="_blank" rel="noopener">Order a pack ↗</a></div></div>
+    <div class="price-card popular reveal"><span class="popular-badge">Most Popular</span><div><div class="package-icon" aria-hidden="true">🚀</div><h3>Full Launch Package</h3><div class="package-label">For Meme Coins</div><p>Everything a meme coin needs to go from idea to deploy — daily artworks, identity, character creation, handled end to end.</p><ul><li>Full PFP + banner for X &amp; Dexscreener</li><li>Logo &amp; 10 stickers for your community</li><li>Pack of 10 memes</li><li>Daily artwork production</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$800</div><a class="btn primary" href="https://t.me/arslancyan" target="_blank" rel="noopener">Plan your launch ↗</a></div></div>
+    <div class="price-card reveal"><div><div class="package-icon" aria-hidden="true">🖼️</div><h3>Art Commission</h3><div class="package-label">Custom Pieces</div><p>A custom character or illustration made for your project — PFP, banner art, or standalone piece in any of my styles.</p><ul><li>Concept + 1 revision round</li><li>High-res file delivery</li><li>Delivered in 3–5 days</li></ul></div><div class="price-footer"><div class="price-caption">From</div><div class="price">$100</div><a class="btn" href="https://t.me/arslancyan" target="_blank" rel="noopener">Start a commission ↗</a></div></div>
+    <div class="price-card wide reveal"><div><div class="package-icon" aria-hidden="true">😎</div><h3>PFP Projects</h3><div class="package-label">Full Collection Creation</div><p>From concept to ready-to-deploy: all the traits you want, any style, with full branding. Delivered fast — 4 to 10 days depending on supply and trait count.</p><div class="price-footer" style="border:0;padding-top:0"><div class="price-caption">From</div><div class="price">$1,999</div><a class="btn" href="https://t.me/arslancyan" target="_blank" rel="noopener" style="width:auto">Discuss your collection ↗</a></div></div><div><ul><li>Full PFP collection — all traits you want</li><li>Any style: cartoon, pixel, glitch, dark fantasy...</li><li>Branding: logo, banners, X &amp; Dexscreener identity</li><li>Ready to deploy — metadata, IPFS, everything</li><li>Delivered in 4–10 days depending on supply &amp; traits</li></ul></div></div>
+  </div>
+  <p class="note">Prices are for reference only and are open to negotiation depending on your project’s needs.</p>
+</div></section>
+
+<!-- Contact -->
+<section class="block" id="contact" style="padding-top:0"><div class="wrap">
+  <div class="contact reveal">
+    <div><span class="eyebrow">Let's create something great</span><h2>Have a project <span class="grad">in mind?</span></h2><p>Get in touch through my contacts here, and let's discuss how we can bring your vision to life.</p></div>
+    <div class="contact-links">
+      <a href="https://t.me/arslancyan" target="_blank" rel="noopener"><span class="ic"><img src="https://cdn.simpleicons.org/telegram/ffffff" alt="">Telegram</span><span class="arr">↗</span></a>
+      <a href="https://x.com/arslancyan" target="_blank" rel="noopener"><span class="ic"><img src="https://cdn.simpleicons.org/x/ffffff" alt="">X / Twitter</span><span class="arr">↗</span></a>
+      <a href="https://opensea.io/arslancyan" target="_blank" rel="noopener"><span class="ic"><img src="https://cdn.simpleicons.org/opensea/ffffff" alt="">OpenSea</span><span class="arr">↗</span></a>
+      <a href="https://www.youtube.com/@cyanbloxy" target="_blank" rel="noopener"><span class="ic"><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="">YouTube · CYANBLOXY</span><span class="arr">↗</span></a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="wrap"><span>© 2026 ARSLANCYAN</span><span>Digital Artist — Since 2022</span></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous">←</button>
+  <img alt="">
+  <button class="lb-btn lb-next" type="button" aria-label="Next">→</button>
+  <span class="lb-count"></span>
+</div>
+
+<script>
+(()=>{
+  // reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // hero tilt
+  const art=document.getElementById('heroArt');
+  if(art&&matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+    art.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.setProperty('--ry',(x*8)+'deg');art.style.setProperty('--rx',(-y*8)+'deg')});
+    art.addEventListener('mouseleave',()=>{art.style.setProperty('--ry','0deg');art.style.setProperty('--rx','0deg')});
+  }
+
+  // more art toggle
+  const m=document.getElementById('masonry'),t=document.getElementById('moreToggle');
+  t.addEventListener('click',()=>{const c=m.classList.toggle('collapsed');t.setAttribute('aria-expanded',!c);t.textContent=c?'Show all 30 artworks ↓':'Show less ↑';if(c)document.getElementById('more-art').scrollIntoView()});
+
+  // lightbox
+  const lb=document.getElementById('lightbox'),img=lb.querySelector('img'),cnt=lb.querySelector('.lb-count');
+  let list=[],i=0,last=null;
+  const show=()=>{const b=list[i];img.src=b.dataset.full;img.alt=b.querySelector('img').alt;cnt.textContent=(i+1)+' / '+list.length};
+  document.querySelectorAll('[data-full]').forEach(b=>b.addEventListener('click',()=>{list=[...document.querySelectorAll('[data-group="'+b.dataset.group+'"]')];i=list.indexOf(b);last=b;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}));
+  const close=()=>{lb.classList.remove('open');img.src='';document.body.style.overflow='';last&&last.focus()};
+  const step=d=>{i=(i+d+list.length)%list.length;show()};
+  lb.querySelector('.lb-close').onclick=close;
+  lb.querySelector('.lb-prev').onclick=()=>step(-1);
+  lb.querySelector('.lb-next').onclick=()=>step(1);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+  // only one video plays at a time
+  document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+})();
+</script>
+</body>
+</html>
