@@ -108,6 +108,24 @@ nav{height:72px;display:flex;align-items:center;justify-content:space-between;ga
 .price-note p{margin-top:8px;color:#c9d2c8;font-size:16px;max-width:680px}
 @media(max-width:860px){.hub{grid-template-columns:1fr;gap:20px;text-align:center;justify-items:center;padding:24px 18px}.hub-icons{justify-content:center}.price-note{flex-direction:column;align-items:flex-start;padding:24px}}
 @media(max-width:400px){.hub-ic{width:74px}}
+.game{display:grid;grid-template-columns:1.35fr 1fr;margin-top:18px;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(178,108,255,.45);background:linear-gradient(140deg,#1a0f33,#0b0a18 70%);box-shadow:0 30px 70px -40px rgba(178,108,255,.8)}
+.game-screen{position:relative;aspect-ratio:16/9;align-self:center;width:100%;overflow:hidden}
+.game-screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slide 10s ease-in-out infinite}
+.game-screen img+img{animation-delay:-5s}
+@keyframes slide{0%,40%{opacity:1}50%,90%{opacity:0}100%{opacity:1}}
+.game-badge{position:absolute;left:14px;top:14px;z-index:2;padding:6px 12px;border-radius:999px;background:#8b3dff;color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.game-info{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:26px 30px}
+.game-head{display:flex;align-items:center;gap:14px}
+.game-head img{width:64px;height:64px;border-radius:14px}
+.game-head h2{font-family:var(--display);font-size:clamp(24px,2.6vw,34px);line-height:1.1;letter-spacing:-.02em}
+.game-head span{font-size:13px;color:#c3b3ee}
+.game-info p{font-size:14.5px;color:#d6d0ea}
+.game-info ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:13px;color:#c3b3ee}
+.game-info li:before{content:"◆ ";color:#b26cff}
+.game-play{align-self:flex-start;font-size:15px;padding:14px 28px}
+@media(max-width:860px){.game{grid-template-columns:1fr}.game-info{padding:20px 18px}.game-play{align-self:stretch}}
+@media(max-width:420px){.game-info ul{grid-template-columns:1fr}.game-badge{font-size:10px;left:10px;top:10px}}
+@media(prefers-reduced-motion:reduce){.game-screen img+img{display:none}}
 .channel-note{margin-top:14px;color:var(--muted);font-size:14px;text-align:center}
 
 /* Hero */
@@ -353,6 +371,19 @@ footer{padding:40px 0 92px;color:var(--dim);font-size:13px;display:flex;justify-
     </div>
     <span class="btn primary hub-cta">lynk.id/arslancyan ↗</span>
   </a>
+  <article class="game" aria-labelledby="gameTitle">
+    <div class="game-screen">
+      <img src="images/web/pullmeup-1.webp" alt="Pull Me Up! summon hall with hero cards rising in a beam of light" width="768" height="432">
+      <img src="images/web/pullmeup-2.webp" alt="Pull Me Up! heroes fighting a lava boss on top of the tower" width="768" height="432">
+      <span class="game-badge">New game on Roblox</span>
+    </div>
+    <div class="game-info">
+      <div class="game-head"><img src="images/web/pullmeup-icon.webp" alt="" width="64" height="64"><div><h2 id="gameTitle">Pull Me Up!</h2><span>Pixel RPG gacha · Phone, tablet &amp; PC</span></div></div>
+      <p>Summon forgotten heroes from 12 broken worlds and lead them up a 100-floor tower. Heroes who fall are gone for good, so know when to retreat.</p>
+      <ul><li>10 free summons to start</li><li>370 pixel heroes, 1 to 5 stars</li><li>Boss every 5 floors and a weekly raid</li><li>English &amp; Bahasa Indonesia</li></ul>
+      <a class="btn primary game-play" href="https://www.roblox.com/games/99989191716834" target="_blank" rel="noopener noreferrer">▶ Play on Roblox</a>
+    </div>
+  </article>
   <div class="hand-divider" role="separator"><span>✍️ 100% hand-drawn below</span></div>
 </section>
 
